@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.3](https://github.com/bucketeer-io/react-native-client-sdk/compare/v0.0.2...v0.0.3) (2026-12-11)
+
+
+### Build System
+
+* **deps:** bump @bucketeer/js-client-sdk to v2.8.0 ([#17](https://github.com/bucketeer-io/react-native-client-sdk/issues/17)) ([82344da](https://github.com/bucketeer-io/react-native-client-sdk/commit/82344da240f824c2aa6860f5918eadfe0fcdd74a))
+
 ## [0.0.2](https://github.com/bucketeer-io/react-native-client-sdk/compare/v0.0.1...v0.0.2) (2026-10-06)
 
 
