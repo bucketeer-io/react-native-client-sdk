@@ -6,8 +6,8 @@
       "name": "JS Client SDK",
       "shortName": "javascript-client-sdk",
       "repo": "bucketeer-io/javascript-client-sdk",
-      "versionFile": "package.json",
-      "versionRegex": "\"devDependencies\"[\\s\\S]*?\"@bucketeer/js-client-sdk\":\\s*\"\\^?([0-9][^\"]*)"
+      "versionFile": "yarn.lock",
+      "versionRegex": "\"@bucketeer/js-client-sdk@npm:[^\"]+\":\\s+version: ([0-9][^\\s]*)"
     }
   ],
   "skipPatterns": [

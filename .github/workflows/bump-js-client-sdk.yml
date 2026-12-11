@@ -31,6 +31,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
+          ref: main
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Setup Node.js
@@ -85,16 +86,17 @@ jobs:
           fi
 
       # The JS SDK publish workflow dispatches this right after `npm publish`,
-      # before the registry metadata lists the new version. Package managers
-      # read the abbreviated document, which is cached separately from the full
-      # one, so both are checked.
+      # before the registry metadata lists the new version. Yarn's configured
+      # registry is polled, for both the abbreviated and the full document,
+      # since each is cached separately.
       - name: Wait for the version to be available on npm
         if: steps.check.outputs.skip != 'true'
         timeout-minutes: 12
         env:
           VERSION: ${{ steps.ctx.outputs.version }}
         run: |
-          URL="https://registry.npmjs.org/@bucketeer%2fjs-client-sdk"
+          REGISTRY="$(yarn config get npmRegistryServer)"
+          URL="${REGISTRY%/}/@bucketeer%2fjs-client-sdk"
           for attempt in $(seq 1 30); do
             if curl -fsSL --max-time 30 -H 'Accept: application/vnd.npm.install-v1+json' "$URL" | jq -e --arg v "$VERSION" '.versions[$v]' > /dev/null \
               && curl -fsSL --max-time 30 "$URL" | jq -e --arg v "$VERSION" '.versions[$v]' > /dev/null; then
