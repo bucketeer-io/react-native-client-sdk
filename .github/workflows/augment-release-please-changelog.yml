@@ -1,5 +1,5 @@
 # Augments release-please's auto-generated CHANGELOG.md with release notes
-# from the JS Client SDK whenever the release-please PR bumps its version.
+# from the JS and React Client SDKs whenever the release-please PR bumps their versions.
 #
 # The script is idempotent (uses <!-- dependency-changes:start/end --> sentinel
 # HTML comments) so this workflow can safely re-run after release-please
@@ -68,7 +68,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Augment CHANGELOG.md with JS Client SDK changes
+      - name: Augment CHANGELOG.md with dependency SDK changes
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/augment-changelog.mjs --base-ref "${{ steps.previous.outputs.tag }}"
@@ -84,7 +84,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add CHANGELOG.md
-          git commit -m "docs(changelog): augment with JS Client SDK release notes"
+          git commit -m "docs(changelog): augment with dependency SDK release notes"
           # This push retriggers the workflow, but the script's sentinels make
           # the next run a no-op, so it stops at the "No changes" check above.
           # release-please force-pushes also retrigger it, and the augmentation

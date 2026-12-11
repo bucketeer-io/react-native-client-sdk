@@ -1,6 +1,6 @@
 {
-  "sectionTitle": "JS Client SDK Changes",
-  "sectionIntro": "This release also brings the following changes from the underlying JavaScript client SDK.",
+  "sectionTitle": "Dependency Changes",
+  "sectionIntro": "This release also brings the following changes from the underlying Bucketeer SDKs.",
   "dependencies": [
     {
       "name": "JS Client SDK",
@@ -8,12 +8,20 @@
       "repo": "bucketeer-io/javascript-client-sdk",
       "versionFile": "yarn.lock",
       "versionRegex": "\"@bucketeer/js-client-sdk@npm:[^\"]+\":\\s+version: ([0-9][^\\s]*)"
+    },
+    {
+      "name": "React Client SDK",
+      "shortName": "react-client-sdk",
+      "repo": "bucketeer-io/react-client-sdk",
+      "versionFile": "yarn.lock",
+      "versionRegex": "\"@bucketeer/react-client-sdk@npm:[^\"]+\":\\s+version: ([0-9][^\\s]*)"
     }
   ],
   "skipPatterns": [
     "^\\*\\*deps:\\*\\*\\s+update\\s+all\\s+non-major\\s+dependencies"
   ],
   "sectionOrder": [
+    "⚠ BREAKING CHANGES",
     "Features",
     "Bug Fixes",
     "Performance Improvements",
