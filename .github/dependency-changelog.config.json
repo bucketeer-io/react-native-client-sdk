@@ -1,0 +1,25 @@
+{
+  "sectionTitle": "JS Client SDK Changes",
+  "sectionIntro": "This release also brings the following changes from the underlying JavaScript client SDK.",
+  "dependencies": [
+    {
+      "name": "JS Client SDK",
+      "shortName": "javascript-client-sdk",
+      "repo": "bucketeer-io/javascript-client-sdk",
+      "versionFile": "yarn.lock",
+      "versionRegex": "\"@bucketeer/js-client-sdk@npm:[^\"]+\":\\s+version: ([0-9][^\\s]*)"
+    }
+  ],
+  "skipPatterns": [
+    "^\\*\\*deps:\\*\\*\\s+update\\s+all\\s+non-major\\s+dependencies"
+  ],
+  "sectionOrder": [
+    "Features",
+    "Bug Fixes",
+    "Performance Improvements",
+    "Reverts",
+    "Refactoring",
+    "Miscellaneous",
+    "Build System"
+  ]
+}
