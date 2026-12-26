@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.0.4](https://github.com/bucketeer-io/react-native-client-sdk/compare/v0.0.3...v0.0.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* widen the react-native peer range to support React 19 ([#32](https://github.com/bucketeer-io/react-native-client-sdk/issues/32)) ([fa4ef03](https://github.com/bucketeer-io/react-native-client-sdk/commit/fa4ef03904ac840bd4fd3aec7d48d2ed71c9665f))
+
+
+### Build System
+
+* **deps:** bump @bucketeer/react-client-sdk to v0.1.2 ([#31](https://github.com/bucketeer-io/react-native-client-sdk/issues/31)) ([071a804](https://github.com/bucketeer-io/react-native-client-sdk/commit/071a804db0c908afa58c39c228d4ca8f8e7de9ed))
+* **deps:** refresh yarn.lock to fix vulnerable packages [SECURITY] ([#22](https://github.com/bucketeer-io/react-native-client-sdk/issues/22)) ([884be93](https://github.com/bucketeer-io/react-native-client-sdk/commit/884be9316e5e7d16c8186114912b72e6722de85c))
+
 ## [0.0.3](https://github.com/bucketeer-io/react-native-client-sdk/compare/v0.0.2...v0.0.3) (2026-12-11)
 
 
