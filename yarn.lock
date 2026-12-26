@@ -1882,14 +1882,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bucketeer/react-client-sdk@npm:^0.1.0":
-  version: 0.1.0
-  resolution: "@bucketeer/react-client-sdk@npm:0.1.0"
+"@bucketeer/react-client-sdk@npm:^0.1.2":
+  version: 0.1.2
+  resolution: "@bucketeer/react-client-sdk@npm:0.1.2"
   peerDependencies:
-    "@bucketeer/js-client-sdk": ">=2.4.0 < 3.0.0"
+    "@bucketeer/js-client-sdk": ">=2.8.0 < 3.0.0"
     react: ">=18.2.0 < 20.0.0"
     react-dom: ">=18.2.0 < 20.0.0"
-  checksum: ad15d0dae27b58911735048bfe86de9c7f552c1a383e6701f3ef330e2868cc85401f8d6636f5c450735fb79e7d1cc446a8b3741e549978ff45a46a47179fa70b
+  checksum: 14138a1f77e2c1e94cf11894ed1e35c0f70e56cd534847023ad0fc02744f7c725bbedb8c5500bb049f9d90e1b7f8c29b529bf6f46c942c15e9918380f704beb1
   languageName: node
   linkType: hard
 
@@ -1898,7 +1898,7 @@ __metadata:
   resolution: "@bucketeer/react-native-client-sdk@workspace:."
   dependencies:
     "@bucketeer/js-client-sdk": ^2.8.0
-    "@bucketeer/react-client-sdk": ^0.1.0
+    "@bucketeer/react-client-sdk": ^0.1.2
     "@commitlint/config-conventional": ^19.6.0
     "@eslint/compat": ^1.2.7
     "@eslint/eslintrc": ^3.3.0
@@ -7382,7 +7382,7 @@ __metadata:
   dependencies:
     "@babel/core": ^7.20.0
     "@bucketeer/js-client-sdk": ^2.8.0
-    "@bucketeer/react-client-sdk": ^0.1.0
+    "@bucketeer/react-client-sdk": ^0.1.2
     "@expo/metro-runtime": ~4.0.1
     "@react-native-async-storage/async-storage": ^1.23.1
     "@types/react": 18.3.1
@@ -7402,7 +7402,7 @@ __metadata:
   dependencies:
     "@babel/core": ^7.20.0
     "@bucketeer/js-client-sdk": ^2.8.0
-    "@bucketeer/react-client-sdk": ^0.1.0
+    "@bucketeer/react-client-sdk": ^0.1.2
     "@expo/metro-runtime": 6.1.2
     "@react-native-async-storage/async-storage": ^1.23.1
     "@types/react": 19.1.0
