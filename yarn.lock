@@ -1925,7 +1925,7 @@ __metadata:
     "@bucketeer/react-client-sdk": ">=0.1.0 < 1.0.0"
     "@react-native-async-storage/async-storage": ^1.23.1
     react: ">=18.2.0 < 20.0.0"
-    react-native: ^0.76.0
+    react-native: ">=0.76.0 <0.82.0"
   languageName: unknown
   linkType: soft
 
