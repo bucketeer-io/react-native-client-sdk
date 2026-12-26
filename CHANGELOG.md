@@ -13,6 +13,25 @@
 * **deps:** bump @bucketeer/react-client-sdk to v0.1.2 ([#31](https://github.com/bucketeer-io/react-native-client-sdk/issues/31)) ([071a804](https://github.com/bucketeer-io/react-native-client-sdk/commit/071a804db0c908afa58c39c228d4ca8f8e7de9ed))
 * **deps:** refresh yarn.lock to fix vulnerable packages [SECURITY] ([#22](https://github.com/bucketeer-io/react-native-client-sdk/issues/22)) ([884be93](https://github.com/bucketeer-io/react-native-client-sdk/commit/884be9316e5e7d16c8186114912b72e6722de85c))
 
+<!-- dependency-changes:start -->
+
+### Dependency Changes
+
+This release also brings the following changes from the underlying Bucketeer SDKs.
+
+#### React Client SDK ([v0.1.0...v0.1.2](https://github.com/bucketeer-io/react-client-sdk/compare/v0.1.0...v0.1.2))
+
+##### Miscellaneous
+
+* update @bucketeer/js-client-sdk to 2.6.1
+
+##### Build System
+
+* **deps:** bump example vite to 7.3.8 [SECURITY] ([react-client-sdk#23](https://github.com/bucketeer-io/react-client-sdk/issues/23))
+* **deps:** bump @bucketeer/js-client-sdk to v2.8.0 ([react-client-sdk#20](https://github.com/bucketeer-io/react-client-sdk/issues/20))
+
+<!-- dependency-changes:end -->
+
 ## [0.0.3](https://github.com/bucketeer-io/react-native-client-sdk/compare/v0.0.2...v0.0.3) (2026-12-11)
 
 
