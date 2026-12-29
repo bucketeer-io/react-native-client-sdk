@@ -1,0 +1,14 @@
+# Accepted exceptions for OSV-Scanner, which runs in
+# .github/workflows/security-scan.yaml.
+#
+# Keep this file in sync with .trivyignore. An entry also covers every alias of
+# the listed ID (CVE and GHSA IDs for the same vulnerability).
+
+[[IgnoredVulns]]
+id = "GHSA-23hp-3jrh-7fpw" # CVE-2026-59873
+reason = """
+The tar advisory is about denial of service when extracting an untrusted \
+archive. tar 6 is not a dependency of the published SDK. It only comes from \
+Expo 52 in demo/expo_react_18, which uses it in development and CI on npm \
+packages and Expo templates. There is no fix for tar 6, and @expo/cli 0.22 \
+does not work with tar 7. Remove this entry once that demo moves off Expo 52."""
