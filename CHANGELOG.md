@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.0.5](https://github.com/bucketeer-io/react-native-client-sdk/compare/v0.0.4...v0.0.5) (2026-12-30)
+
+
+### Build System
+
+* **deps:** bump @xmldom/xmldom from 0.7.13 to 0.8.15 ([#37](https://github.com/bucketeer-io/react-native-client-sdk/issues/37)) ([22bbc06](https://github.com/bucketeer-io/react-native-client-sdk/commit/22bbc06af6f0e1e9bd3dd3b964215f45c32a262d))
+* **deps:** bump node-forge from 1.4.5 to 1.5.0 ([#38](https://github.com/bucketeer-io/react-native-client-sdk/issues/38)) ([f36565f](https://github.com/bucketeer-io/react-native-client-sdk/commit/f36565f6fe18215b42d8509064074eeae57c37f8))
+* **deps:** bump postcss from 8.4.49 to 8.5.18 ([#39](https://github.com/bucketeer-io/react-native-client-sdk/issues/39)) ([89f0596](https://github.com/bucketeer-io/react-native-client-sdk/commit/89f0596d12306a99c9afb605220d800cc8d70606))
+* **deps:** upgrade tar to v8 and Node.js to 22 ([#34](https://github.com/bucketeer-io/react-native-client-sdk/issues/34)) ([78e9bf0](https://github.com/bucketeer-io/react-native-client-sdk/commit/78e9bf0834a8cb13dd6b3c1dc5e196adb7460ac6))
+
 ## [0.0.4](https://github.com/bucketeer-io/react-native-client-sdk/compare/v0.0.3...v0.0.4) (2026-12-26)
 
 
