@@ -142,6 +142,7 @@
     "@expo/cli@0.22.26": "patch:@expo/cli@npm%3A0.22.26#./.yarn/patches/expo-cli-npm-0.22.26-tar8.patch",
     "@expo/cli@54.0.16": "patch:@expo/cli@npm%3A54.0.16#./.yarn/patches/expo-cli-npm-54.0.16-tar8.patch",
     "@xmldom/xmldom@~0.7.7": "0.8.15",
+    "postcss@~8.4.32": "8.5.18",
     "tar": "^8.2.3"
   }
 }
